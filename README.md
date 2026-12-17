@@ -14,38 +14,39 @@
 
 ## About Me
 
-Main ek self-taught full-stack developer hoon, jo village background se aaya hai aur
-ab real products build karta hai. BCA complete kar chuka hoon aur abhi MCA kar raha hoon.
-Mera focus hai production-ready web apps banana, jinme AI features (Groq, LLaMA, Gemini)
-integrate hote hain. Freelancing karta hoon aur hackathons mein regularly participate karta hoon.
+I am a full-stack developer focused on building production-ready web applications
+with AI features powered by Groq, LLaMA and Gemini. I hold a BCA degree and am
+currently pursuing my MCA. I work with React, Next.js, Node.js, FastAPI and
+Java Spring Boot, and I enjoy taking projects from idea to deployment.
+I freelance for clients and take part in hackathons regularly.
 
 - 🔭 Building full-stack apps with AI integrations
-- 🏆 4+ hackathons participated
-- 💼 Freelancing for clients, open to SDE internships at product-based companies
+- 🏆 Participated in 4+ hackathons
+- 💼 Freelancing, and open to SDE internships at product-based companies
 - 🎓 OCI AI Foundations Associate (2025) | Google Gemini Certified Student
-- 🧪 Job simulations completed: Deloitte, JPMorgan Chase, Accenture (Forage)
+- 🧪 Completed job simulations: Deloitte, JPMorgan Chase, Accenture (Forage)
 
 ## Featured Projects
 
-### 🧠 [MindfulAI](https://mindfulai.vercel.app)
-AI-powered mental wellness companion, fully deployed and live.
-- Mood tracking, session history, and JWT authentication
-- Multilingual chat: English, Hindi and Hinglish
+### 🧠 [MindfulAI](https://mindfulai-liart.vercel.app/)
+An AI-powered mental wellness companion, fully deployed and live.
+- Mood tracking, session history and JWT authentication
+- Multilingual chat in English, Hindi and Hinglish
 - Voice input and medicine image scanning
 - Freemium chat limits
 - **Stack:** Next.js 14, Node.js, Express, MongoDB Atlas, Groq (LLaMA 3.3 70B)
 
-[🔗 Live Demo](https://mindfulai.vercel.app)
+[🔗 Live Demo](https://mindfulai-liart.vercel.app/)
 
-### 🎓 [CampusVerse](https://campus-verse-ruby.vercel.app)
-Opportunity aggregator for Indian college students: hackathons, internships,
-jobs, scholarships and coding contests in one place.
+### 🎓 [CampusVerse](https://campusverse-in.vercel.app/)
+An opportunity aggregator for Indian college students, bringing hackathons,
+internships, jobs, scholarships and coding contests into one place.
 - Live data sync from Devpost, Codeforces and Adzuna using cron jobs
-- JWT auth, bookmarks, gamification and Apply links on every card
+- JWT auth, bookmarks, gamification and an Apply link on every card
 - Frontend on Vercel, backend on Render, data on MongoDB Atlas
 - **Stack:** Next.js 14, Node.js, Express, MongoDB Atlas
 
-[🔗 Live Demo](https://campus-verse-ruby.vercel.app)
+[🔗 Live Demo](https://campusverse-in.vercel.app/)
 
 ## Tech Stack
 
@@ -96,7 +97,7 @@ jobs, scholarships and coding contests in one place.
 
 ## 🤝 Let's Work Together
 
-Agar tumhe web app, AI integration ya MVP banwana hai, to mujhse contact karo:
+Need a web app, an AI integration or an MVP built? Get in touch:
 📧 vaibhavbhatt1585@gmail.com
 
 ---
